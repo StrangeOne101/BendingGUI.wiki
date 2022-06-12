@@ -109,7 +109,7 @@ public class RandomizerSupport {
     public static MenuItem randomizeItem(MenuBendingOptions menu) {
         if (!(menu.thePlayer instanceof Player) || ((Player) menu.thePlayer).hasPermission("bending.command.randomize")) return null;
 
-        final Player player = (Player) menu.thePlayer;
+        final Player player = (Player) menu.thePlayer; //The player this menu is for. menu.openPlayer is the player viewing the menu
         MenuItem item = new MenuItem(ChatColor.YELLOW + "Randomize Bending", Material.BEDROCK) {
             @Override
             public void onClick(Player clicker) {
@@ -152,5 +152,12 @@ Then you register it with
 API.addCustomMenuIcon(MenuBendingOptions.class, RandomizerSupport::randomizeItem, 32);
 ```
 Index 32 is the 4th from the bottom right slot. Which is currently the only free slot in the main bending menu.
+
+The following menus are supported:
+- `MenuBendingOptions.class` - The main bending menu that contains abilities, slots, toggles, etc
+- `MenuSelectElement.class` - The menu for selecting an element. Either from having no element or from changing your element
+- `MenuEditElements.class` - The menu for editing what elements a player has
+- `MenuPlayers.class` - The menu for viewing the bending of all players on the server
+- `MenuSelectPresets.class` - The menu for viewing a player's presets
 
 
