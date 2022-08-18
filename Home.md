@@ -20,7 +20,7 @@ First, you will need a bending compass to right click to configure your bending.
 
 When you right click it, you'll have an interface where you can easily bind, clear and get help with your bending.
 
-<p align="center"><img src="https://github.com/StrangeOne101/BendingGUI/blob/master/hack_two.png" height=440 width =400 /></p>
+<p align="center"><img src="https://github.com/StrangeOne101/BendingGUI/blob/master/docs/guide.png" height=440 width =400 /></p>
 
 To bind new moves, simply click an ability at the top and click a slot to bind it to. You can see a description for each move when you hover over it. To remove moves, first toggle on the removal tool (barrier icon) and then click the slots you wish to clear. To a more in depth explanation about an ability, click the info tool (sign icon) and then click the move (or slot) you wish to know about.
 
